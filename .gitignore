@@ -1,0 +1,21 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Lambda packages
+*.zip
+
+# Credentials and secrets
+.env
+*.pem
+*.key
+credentials
+
+# Python
+__pycache__/
+*.pyc
